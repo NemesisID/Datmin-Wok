@@ -9,3 +9,29 @@ backups/
 *.db
 *.db-wal
 *.db-shm
+
+# Model weights, cache HuggingFace, & artefak training
+models/
+*.joblib
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs & file sementara
+*.log
+
+# File CAD / non-proyek
+*.SLDPRT
+*.SLDASM
+*.SLDDRW
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
